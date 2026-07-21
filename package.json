@@ -1,0 +1,22 @@
+{
+  "name": "ai-business-os-africa",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:api": "pnpm --filter api start:dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "prisma:generate": "pnpm --filter db generate",
+    "prisma:migrate": "pnpm --filter db migrate:dev"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

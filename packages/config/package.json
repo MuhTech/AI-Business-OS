@@ -1,0 +1,16 @@
+{
+  "name": "@aibos/config",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "files": [
+    "base.tsconfig.json",
+    "eslint-preset.js",
+    "prettier.config.js"
+  ],
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.0"
+  }
+}
