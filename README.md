@@ -2,7 +2,14 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-AI Business OS Africa is an open-source AI-powered business operating system for entrepreneurs, helping teams automate operations, content creation, marketing, sales, and day-to-day productivity workflows from a single platform.
+A modular AI operating system for founders and small teams to run operations, sales, marketing, and daily workflows from one platform.
+
+## GitHub metadata
+
+- Repository tagline: A modular AI operating system for founders and small teams to run operations, sales, marketing, and daily workflows from one platform.
+- About section: Open-source AI-powered business operating system for entrepreneurs and small teams.
+- Suggested topics: ai, automation, business-operations, entrepreneurship, nextjs, nestjs, prisma, open-source, productivity, saas
+- Website URL: add your deployed app URL in GitHub repository settings once you have one live.
 
 This monorepo implements the product vision documented in the planning folder and is structured around a Next.js web app, a NestJS API, shared packages, and Prisma-backed data models.
 
